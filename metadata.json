@@ -1,0 +1,8 @@
+{
+  "name": "LearnMate",
+  "description": "An accessible, voice-first AI personal learning tutor that transforms study documents into interactive spoken lessons, bilingual English and Roman Urdu explanations, smart notes, and accessible quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
